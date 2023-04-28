@@ -78,7 +78,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 > [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
-Triggered after the user has given an answer to the authorization prompt. After this you can use [AppTrackingTransparency_status](home#apptrackingtransparency_status) to check the authorization status.
+Triggered once the user has responded to the authorization prompt, you can now check the authorization status using [AppTrackingTransparency_status](home#apptrackingtransparency_status).
 
 |Key|Type|Description|
 |----|----|----|
