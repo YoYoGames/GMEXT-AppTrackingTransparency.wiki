@@ -34,15 +34,19 @@ Checks whether or not the App Tracking Transparency feature is available. This f
 
 **Syntax:**
 
-> ```
+> ```gml
 > AppTrackingTransparency_available()
 > ```
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
-> [boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -56,33 +60,37 @@ Checks whether or not the App Tracking Transparency feature is available. This f
 
 The function is a one-time request to authorize or deny access to app-related data that can be used for tracking the user or the device. The system remembers the user’s choice and doesn’t prompt again unless a user uninstalls and then reinstalls the app on the device.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
 **Syntax:**
 
-> ```
+> ```gml
 > AppTrackingTransparency_request()
 > ```
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 Triggered once the user has responded to the authorization prompt, you can now check the authorization status using [AppTrackingTransparency_status](home#apptrackingtransparency_status).
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"AppTrackingTransparency"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"AppTrackingTransparency"`|
 
 <br>
 
@@ -100,9 +108,13 @@ This function returns the current authorization status for your application.
 
 **Syntax:**
 
-> ```
+> ```gml
 > AppTrackingTransparency_status()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
